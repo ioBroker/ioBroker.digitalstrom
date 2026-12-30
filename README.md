@@ -974,7 +974,7 @@ existed in 2.4.2 and earlier - they fail silently, which is why they never showe
 MIT License
 
 Copyright (c) 2020-2021 Apollon77 <iobroker@fischer-ka.de>
-Copyright (c) 2026 André Schmitz (fork, maintenance and modifications)
+Copyright (c) 2026-2027 André Schmitz (fork, maintenance and modifications)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
